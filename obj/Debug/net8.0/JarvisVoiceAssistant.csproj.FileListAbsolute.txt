@@ -1,0 +1,5 @@
+C:\Users\Koustab\JarvisVoiceAssistant\obj\Debug\net8.0\JarvisVoiceAssistant.csproj.AssemblyReference.cache
+C:\Users\Koustab\JarvisVoiceAssistant\obj\Debug\net8.0\JarvisVoiceAssistant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Koustab\JarvisVoiceAssistant\obj\Debug\net8.0\JarvisVoiceAssistant.AssemblyInfoInputs.cache
+C:\Users\Koustab\JarvisVoiceAssistant\obj\Debug\net8.0\JarvisVoiceAssistant.AssemblyInfo.cs
+C:\Users\Koustab\JarvisVoiceAssistant\obj\Debug\net8.0\JarvisVoiceAssistant.csproj.CoreCompileInputs.cache

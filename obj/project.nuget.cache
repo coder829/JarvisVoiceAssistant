@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "EwbeWI1RoK8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Koustab\\JarvisVoiceAssistant\\JarvisVoiceAssistant.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Koustab\\.nuget\\packages\\system.speech\\9.0.10\\system.speech.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
